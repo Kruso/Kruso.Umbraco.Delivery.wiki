@@ -1,6 +1,6 @@
 This package will add a REST-like content delivery API to Umbraco CMS. It provides a number of API endpoints to access content, search, and other functions.
 
-### Main features
+## Main features
 
 * Access [content](#content) in various ways. There are several ways to tweak the outputted json and how deep content structure that will be returned.
 * Get an [XML sitemap](#sitemap).
