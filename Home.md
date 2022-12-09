@@ -3,7 +3,7 @@ This package will add a REST-like content delivery API to Umbraco CMS. It provid
 ## Design Goals
 
 * **Minimal Installation and Configuration requirements**. As far as possible, you should be able to Install Kruso.Umbraco.Delivery and start developing.
-* **Respect how Umbraco works**. Use umbraco as you would expect as a content editor or developers. Kruso.Umbraco.Delivery will only return Json for a page if you want it to.
+* **Respect how Umbraco works**. Use umbraco as you would expect as a content editor or developer. Kruso.Umbraco.Delivery will only return Json for a page if you want it to.
 * **Performance**. Json documents should be returned fast and Umbraco should continue to scale well.
 * **Support Small Sites and Large**. Many smaller sites use Umbraco as a place to implement other backend functions not related to the CMS, such as fetching data from external system. Allow developers to modify the Json data to include custom data.
 
