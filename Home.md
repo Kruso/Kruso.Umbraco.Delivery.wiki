@@ -9,13 +9,17 @@ This package will add a REST-like content delivery API to Umbraco CMS. It provid
 
 ## Main features
 
-* **Access your content** in either Json or Html depending on your needs and allow the Json output to be modified or enriched. Clients can choose which fields and how much data should be returned.
-* **Fully support Search** using Umbraco's Examine API and allow developers to register their own endpoints powered by search.
-* **Provide SEO support**. Get an [XML sitemap](#sitemap), robots.txt and support Umbraco's handling of alternative urls
-* Return all **Translations **set up in Umbraco as Json.
-* Supports multiple sites (in multiple languages) without the need for additional host names for your Umbraco instance.
-* Get **information about sites**, languages, pages and routes through an API endpoint.
+* [Get content](https://github.com/Kruso/Kruso.Umbraco.Delivery/wiki/2.-Using-Kruso.Umbraco.Delivery#get-content) in various ways. There are several ways to tweak the outputted JSON and how deep content structure that will be returned.
+* [Search](https://github.com/Kruso/Kruso.Umbraco.Delivery/wiki/9.-Search-Queries-and-Indexing) using Umbraco's Examine API and customize both the response and how content is indexed.
+* [Provide SEO support](https://github.com/Kruso/Kruso.Umbraco.Delivery/wiki/4.-SEO-Features). Get an XML sitemap and robots.txt. Also supports Umbraco's handling of alternative urls
+* [Return all Translations](https://github.com/Kruso/Kruso.Umbraco.Delivery/wiki/2.-Using-Umbraco.Delivery#the-manifest) set up in Umbraco.
+* Supports multiple sites (in multiple languages) without the need for addtional host names for your Umbraco instance.
+* Supports "hybrid mode". [A page can be returned as a traditional page, or as Json](https://github.com/Kruso/Kruso.Umbraco.Delivery/wiki/1.-Get-Started#the-umbraco-json-template).
+* [Get information about sites and languages, and get all available routes for all documents](https://github.com/Kruso/Kruso.Umbraco.Delivery/wiki/2.-Using-Umbraco.Delivery#the-manifest).
+* Supports [secure/private preview](https://github.com/Kruso/Kruso.Umbraco.Delivery/wiki/3.-Configuration#preview-configuration).
+
 
 As far as possible Umbraco.Delivery will work out of the box without further configuration, even for a multi-site and multi-language setup.
+
 
 
