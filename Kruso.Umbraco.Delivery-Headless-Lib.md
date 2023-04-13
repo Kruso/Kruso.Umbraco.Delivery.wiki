@@ -1,5 +1,52 @@
 This package will add a REST-like content delivery API to Umbraco CMS. It provides a number of API endpoints to access content, search, and other functions.
 
+## Works on
+
+Umbraco v11+
+
+## Setup
+
+Find full setup details in the Wiki _[here](https://github.com/Kruso/Kruso.Umbraco.Delivery/wiki)_
+
+Run the following or or find the package on NuGet _[here](https://www.nuget.org/packages/Kruso.Umbraco.Delivery)_
+```
+dotnet add Kruso.Umbraco.Delivery
+```
+
+Configure Startup.ConfigureServices() like this:
+
+```
+    services.AddUmbracoDeliveryServices(_config);
+
+    services.AddUmbraco(_env, _config)
+        .AddBackOffice()
+        .AddWebsite()
+        .AddComposers()
+        .AddUmbracoDelivery()
+        .AddAzureBlobMediaFileSystem()
+        .Build();
+```
+
+And Startup.Configure() like this:
+
+```
+    app.UseUmbracoDelivery();
+    app.UseResponseCompression();
+
+    app.UseUmbraco()
+        .WithMiddleware(u =>
+        {
+            u.UseBackOffice();
+            u.UseWebsite();
+        })
+        .WithEndpoints(u =>
+        {
+            u.UseInstallerEndpoints();
+            u.UseBackOfficeEndpoints();
+            u.UseWebsiteEndpoints();
+        });
+```
+
 ## Design Goals
 
 * **Minimal Installation and Configuration requirements**. As far as possible, you should be able to Install Kruso.Umbraco.Delivery and start developing.
